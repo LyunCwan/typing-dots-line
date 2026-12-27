@@ -1,9 +1,13 @@
-"""Typing dots one-liner: one believable personal detail (cold coffee), twist = promoted to in-person."""
+"""Typing dots one-liner v2: eleven minutes of dots, aged a year between two imagined messages.
+
+Round 2 rank 626/2212 with the cold-coffee line; this version is shorter,
+one clear scene, specific duration, punch last.
+"""
 
 import os
 
-TEXT = "Dots, gone — I set my cold coffee down like evidence: that message didn't die, it got promoted to a conversation we're having in person."
-# gate: <=140 chars, exactly one personal detail, dots twist lands last
+TEXT = "Three dots for eleven minutes, then nothing — somewhere between 'we need to talk' and 'never mind,' I aged a year."
+# gate: <=140 chars, one scene, dots twist lands last; verified locally 114/140
 
 
 def main() -> None:
